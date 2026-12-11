@@ -1,0 +1,9 @@
+{
+  "source_url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B11016&geo_ids=05000US36001,05000US36083,05000US36091,05000US36093",
+  "release": "acs2024_5yr",
+  "table": "B11016",
+  "retrieved_utc": "2026-12-02T16:57:51.950252+00:00",
+  "response_sha256": "7ad622c4e6286f5215f1f9a237e5094b7a0d9c3e23add7f05dd9722fec0467ed",
+  "leaves_sha256": "423e82c1f6b699680b8b95bd2cd856c323bdba577db834137b844bc05985ef43",
+  "sizes_sha256": "7c817b63c1baa5ccdfaa5f2210b9879df354bdcc475838235ac35766b643f748"
+}

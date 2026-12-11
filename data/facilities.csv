@@ -1,0 +1,8 @@
+node,node_type,area,storage_capacity
+0,bank,36001,50
+d,disposal,36001,0
+P01,pickup,36083,30
+H001,household,synthetic,10
+H002,household,synthetic,10
+H003,household,synthetic,10
+H004,household,synthetic,10

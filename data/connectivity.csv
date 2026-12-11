@@ -1,0 +1,13 @@
+household,node,method,reachable
+H001,H001,delivery,1
+H001,P01,pickup,1
+H001,P01,curbside,0
+H002,H002,delivery,1
+H002,P01,pickup,0
+H002,P01,curbside,1
+H003,H003,delivery,0
+H003,P01,pickup,1
+H003,P01,curbside,1
+H004,H004,delivery,0
+H004,P01,pickup,0
+H004,P01,curbside,0
