@@ -1,0 +1,8 @@
+{
+  "week_start": "2026-12-07", "planning_samples": 16, "seed": 42,
+  "household_count": 4, "participation": 0.8, "penalty_limit": 500,
+  "baseline_kg_per_person": {"grains_starches": 1, "vegetables": 1, "fruit": 0.3, "protein_foods": 0.6, "dairy_alternatives": 0.5, "prepared_meals": 0.4},
+  "festival_multiplier": {"grains_starches": 1, "vegetables": 1, "fruit": 1.1, "protein_foods": 1.2, "dairy_alternatives": 1, "prepared_meals": 1},
+  "method_probabilities": {"normal": {"pickup": 0.6, "curbside": 0.2, "delivery": 0.2}, "adverse": {"pickup": 0.2, "curbside": 0.2, "delivery": 0.6}},
+  "day_probabilities": [0.2, 0.2, 0.2, 0.15, 0.15, 0.05, 0.05], "adverse_weather_probability": 0.15
+}
