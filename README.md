@@ -1,0 +1,3 @@
+How should a food bank distribute its donations when food can expire before it reaches the people who need it? This project turns a seven-day demand forecast into an auditable plan showing what food goes where, on which day, and with which staff member.
+
+The pipeline uses Census-informed synthetic households to simulate requests, then solves an allocation model with SciPy and HiGHS. It tracks requested, service-eligible, and allocated kilograms separately, so a household without a reachable collection option remains visible as unmet need. The outputs describe planned deliveries and disposal—not observed handoffs or measured waste reduction.
